@@ -35,7 +35,7 @@ app: ## 📱 Sobe o app Expo
 
 # ── Produção (rode no servidor) ─────────────────────────────
 
-PROD := docker compose -f compose.prod.yaml
+PROD := docker compose --env-file .env.prod -f compose.prod.yaml
 
 prod-env: ## 🔑 Cria o .env.prod com uma APP_KEY nova
 	@test -f .env.prod && echo ".env.prod já existe" || \
