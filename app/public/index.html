@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Filmatch</title>
+    <meta name="description" content="Escolham o filme sem discussão." />
+
+    <!-- Instalável: "Adicionar à Tela de Início" abre em tela cheia, como app -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#140F1F" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Filmatch" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="apple-touch-icon" href="/icons/icon-180.png" />
+    <link rel="icon" href="/favicon.ico" />
+
+    <style id="expo-reset">
+      html,
+      body {
+        height: 100%;
+        background: #140f1f; /* sem flash branco ao abrir */
+      }
+      body {
+        overflow: hidden;
+        overscroll-behavior: none; /* evita o "puxar pra atualizar" atrapalhar o swipe */
+        -webkit-tap-highlight-color: transparent;
+      }
+      #root {
+        display: flex;
+        height: 100%;
+        flex: 1;
+      }
+    </style>
+  </head>
+
+  <body>
+    <noscript>Ative o JavaScript para usar o Filmatch.</noscript>
+    <div id="root"></div>
+  </body>
+</html>

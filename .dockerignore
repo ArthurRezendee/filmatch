@@ -1,0 +1,27 @@
+# Contexto de build = raiz do repo
+.git
+**/.DS_Store
+**/.env
+**/.env.*
+!**/.env.example
+.env.prod
+
+app/node_modules
+app/.expo
+app/dist
+app/ios
+app/android
+
+backend/vendor
+backend/node_modules
+backend/database/*.sqlite
+backend/database/data
+backend/storage/logs/*
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/bootstrap/cache/*.php
+backend/.phpunit.cache
+backend/public/downloads/*
+
+downloads

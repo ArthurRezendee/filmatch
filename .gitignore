@@ -1,0 +1,4 @@
+.env.prod
+downloads/*
+!downloads/.gitkeep
+.DS_Store
